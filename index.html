@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Dublin–Nairobi Football Bridge connects Dublin's football community with Nairobi's next generation. Donate kits, sponsor grassroots football, or volunteer to make an impact."/>
+  <meta name="keywords" content="football, charity, Kenya, Dublin, grassroots, sports development, community"/>
+  <meta name="author" content="Dublin–Nairobi Football Bridge"/>
+  <meta property="og:title" content="Dublin–Nairobi Football Bridge"/>
+  <meta property="og:description" content="Connecting Dublin football with Nairobi's next generation through kits, coaching, and community impact."/>
+  <meta property="og:type" content="website"/>
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Dublin–Nairobi Football Bridge",
+    "url": "https://dublinnairobi.football",
+    "logo": "https://dublinnairobi.football/logo.png",
+    "description": "Bridging Dublin and Nairobi through grassroots football development",
+    "foundingDate": "2026",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "General Inquiry",
+      "email": "hello@dublinnairobi.football"
+    },
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Dublin",
+        "addressCountry": "IE"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Nairobi",
+        "addressCountry": "KE"
+      }
+    ]
+  }
+  </script>
+
+  <title>Dublin–Nairobi Football Bridge | Grassroots Football Community Impact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --lime: #84cc16;
+      --lime-dark: #65a30d;
+      --orange: #f97316;
+      --orange-dark: #ea580c;
+      --black: #080c04;
+      --dark: #0f1a08;
+      --mid: #1a2e0f;
+      --text-dim: rgba(255,255,255,0.52);
+      --text-body: rgba(255,255,255,0.82);
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--black); color: #fff; font-family: 'Barlow', sans-serif; overflow-x: hidden; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 999;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.1rem 3.5rem;
+      background: rgba(8,12,4,0.88); backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(132,204,22,0.15);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+    .nav-logo .badge {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lime), var(--orange));
+      display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+    }
+    .nav-logo .wordmark { font-family: 'Barlow Condensed', sans-serif; font-size: 1.1rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; line-height: 1.1; }
+    .nav-logo .wordmark span { color: var(--lime); display: block; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--text-dim); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; position: relative; }
+    .nav-links a:hover, .nav-links a.active { color: var(--lime); }
+    .nav-links a.active::after { content: ''; position: absolute; bottom: -8px; left: 0; right: 0; height: 2px; background: var(--lime); }
+    .nav-cta { background: var(--lime); color: var(--black); padding: 0.6rem 1.4rem; border-radius: 2px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--orange); }
+    .nav-toggle { display: none; background: none; border: none; color: var(--lime); font-size: 1.5rem; cursor: pointer; }
+
+    /* Mobile Menu */
+    .mobile-menu { display: none; position: fixed; top: 70px; left: 0; right: 0; background: rgba(8,12,4,0.95); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(132,204,22,0.15); flex-direction: column; gap: 1rem; padding: 2rem; z-index: 998; }
+    .mobile-menu a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+    .mobile-menu a:hover { color: var(--lime); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh; position: relative;
+      display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+      padding: 10rem 3.5rem 5rem; overflow: hidden;
+    }
+    .pitch-lines { position: absolute; inset: 0; opacity: 0.06; background-image: linear-gradient(var(--lime) 1px, transparent 1px), linear-gradient(90deg, var(--lime) 1px, transparent 1px); background-size: 80px 80px; }
+    .hero-glow { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 65% 50%, rgba(132,204,22,0.07) 0%, transparent 70%), radial-gradient(ellipse 40% 60% at 20% 80%, rgba(249,115,22,0.05) 0%, transparent 60%); }
+    .pitch-circle { position: absolute; right: 7%; top: 50%; transform: translateY(-50%); width: 400px; height: 400px; border-radius: 50%; border: 1px solid rgba(132,204,22,0.1); display: flex; align-items: center; justify-content: center; }
+    .pitch-circle-inner { width: 200px; height: 200px; border-radius: 50%; border: 1px solid rgba(132,204,22,0.08); display: flex; align-items: center; justify-content: center; font-size: 6rem; opacity: 0.1; animation: spin 25s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .hero-content { position: relative; z-index: 1; max-width: 740px; }
+    .hero-pill { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(132,204,22,0.1); border: 1px solid rgba(132,204,22,0.28); border-radius: 100px; padding: 0.35rem 1rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--lime); margin-bottom: 2rem; animation: fadeUp 0.5s ease both; }
+    .hero-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--lime); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
+    .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(3.5rem, 8vw, 7rem); font-weight: 900; line-height: 0.93; letter-spacing: -0.01em; text-transform: uppercase; margin-bottom: 1.5rem; animation: fadeUp 0.5s 0.1s ease both; }
+    .h1-lime { color: var(--lime); }
+    .h1-orange { color: var(--orange); }
+    .h1-grad { background: linear-gradient(135deg, var(--lime), var(--orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero-sub { font-size: 1.05rem; line-height: 1.8; color: var(--text-body); font-weight: 300; max-width: 540px; margin-bottom: 2.5rem; animation: fadeUp 0.5s 0.2s ease both; }
+    .hero-sub strong { color: var(--lime); font-weight: 600; }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.5s 0.3s ease both; }
+    .btn-lime { background: var(--lime); color: var(--black); padding: 0.9rem 2.2rem; border-radius: 2px; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, transform 0.2s; display: inline-block; border: none; cursor: pointer; font-family: 'Barlow', sans-serif; }
+    .btn-lime:hover { background: var(--lime-dark); transform: translateY(-2px); }
+    .btn-ghost { border: 1.5px solid rgba(255,255,255,0.22); color: #fff; padding: 0.9rem 2.2rem; border-radius: 2px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; transition: border-color 0.2s, color 0.2s; display: inline-block; cursor: pointer; background: none; font-family: 'Barlow', sans-serif; }
+    .btn-ghost:hover { border-color: var(--lime); color: var(--lime); }
+    .hero-flags { position: absolute; bottom: 3rem; right: 3.5rem; z-index: 1; display: flex; align-items: center; gap: 1rem; animation: fadeUp 0.5s 0.4s ease both; }
+    .flag-pair { display: flex; align-items: center; gap: 0.5rem; font-size: 1.8rem; }
+    .flag-arrow { font-size: 1rem; color: var(--lime); }
+    .flag-label { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+
+    /* NEWSLETTER SIGNUP */
+    .newsletter-banner { background: linear-gradient(135deg, rgba(132,204,22,0.1), rgba(249,115,22,0.08)); border-top: 1px solid rgba(132,204,22,0.2); border-bottom: 1px solid rgba(132,204,22,0.2); padding: 2.5rem 3.5rem; text-align: center; }
+    .newsletter-banner h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .newsletter-banner p { color: var(--text-body); font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .newsletter-form { display: flex; gap: 0.5rem; max-width: 500px; margin: 0 auto; }
+    .newsletter-form input { flex: 1; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #fff; padding: 0.8rem 1.2rem; border-radius: 2px; font-family: 'Barlow', sans-serif; outline: none; transition: border-color 0.2s; }
+    .newsletter-form input:focus { border-color: var(--lime); }
+    .newsletter-form input::placeholder { color: rgba(255,255,255,0.3); }
+    .newsletter-form button { background: var(--lime); color: var(--black); padding: 0.8rem 1.5rem; border: none; border-radius: 2px; font-weight: 700; cursor: pointer; font-family: 'Barlow', sans-serif; transition: background 0.2s; }
+    .newsletter-form button:hover { background: var(--lime-dark); }
+
+    /* STORY */
+    .story { background: var(--dark); padding: 7rem 3.5rem; display: grid; grid-template-columns: 1fr 1.2fr; gap: 6rem; align-items: center; }
+    .story-card { background: var(--mid); border: 1px solid rgba(132,204,22,0.18); border-radius: 4px; padding: 3rem; text-align: center; }
+    .birthday-badge { display: inline-block; background: linear-gradient(135deg, var(--lime), var(--orange)); color: var(--black); font-family: 'Barlow Condensed', sans-serif; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 1rem; border-radius: 100px; margin-bottom: 1.5rem; }
+    .story-year { font-family: 'Barlow Condensed', sans-serif; font-size: 6rem; font-weight: 900; line-height: 1; color: var(--lime); display: block; }
+    .story-year-label { font-size: 0.82rem; color: var(--text-dim); letter-spacing: 0.1em; text-transform: uppercase; }
+    .story-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+    .story-stat { background: rgba(132,204,22,0.07); border: 1px solid rgba(132,204,22,0.13); border-radius: 3px; padding: 1.2rem; text-align: center; }
+    .story-stat .n { font-size: 1.8rem; line-height: 1; }
+    .story-stat .l { font-size: 0.7rem; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.3rem; }
+
+    .section-tag { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--lime); font-weight: 600; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.6rem; }
+    .section-tag::before { content: ''; display: block; width: 24px; height: 2px; background: var(--lime); flex-shrink: 0; }
+    .section-h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 900; text-transform: uppercase; line-height: 1.0; letter-spacing: -0.01em; margin-bottom: 1.5rem; }
+    .acc-lime { color: var(--lime); }
+    .acc-orange { color: var(--orange); }
+    .story p { font-size: 1rem; line-height: 1.8; color: var(--text-body); margin-bottom: 1.2rem; font-weight: 300; }
+    .story p strong { color: #fff; font-weight: 600; }
+    .quote-block { border-left: 3px solid var(--orange); padding: 1rem 1.5rem; background: rgba(249,115,22,0.06); border-radius: 0 3px 3px 0; margin-top: 1.5rem; }
+    .quote-block p { font-size: 1rem; font-style: italic; color: var(--text-body); margin: 0; line-height: 1.75; }
+    .quote-block cite { display: block; margin-top: 0.6rem; font-size: 0.78rem; color: var(--orange); font-style: normal; font-weight: 600; }
+
+    /* MISSION */
+    .mission { padding: 7rem 3.5rem; background: var(--black); }
+    .mission-header { max-width: 600px; margin-bottom: 4rem; }
+    .mission-lead { color: var(--text-body); font-size: 1rem; line-height: 1.75; font-weight: 300; }
+    .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: rgba(132,204,22,0.08); border-radius: 4px; overflow: hidden; }
+    .mission-item { background: var(--dark); padding: 2.5rem 2rem; transition: background 0.3s, transform 0.3s; }
+    .mission-item:hover { background: var(--mid); transform: translateY(-4px); }
+    .mission-icon { width: 50px; height: 50px; border-radius: 3px; background: rgba(132,204,22,0.1); border: 1px solid rgba(132,204,22,0.2); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 1.2rem; }
+    .mission-item h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.8rem; }
+    .mission-item p { font-size: 0.88rem; line-height: 1.7; color: var(--text-dim); }
+
+    /* IMPACT */
+    .impact { padding: 7rem 3.5rem; background: var(--dark); position: relative; overflow: hidden; }
+    .impact::before { content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(132,204,22,0.04) 0%, transparent 70%); pointer-events: none; }
+    .impact-header { text-align: center; margin-bottom: 4rem; }
+    .impact-header .section-tag { justify-content: center; }
+    .impact-header .section-tag::before { display: none; }
+    .impact-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: rgba(255,255,255,0.04); border-radius: 4px; overflow: hidden; margin-bottom: 5rem; }
+    .impact-stat { background: var(--black); padding: 2.5rem 1.5rem; text-align: center; }
+    .impact-stat .big { font-family: 'Barlow Condensed', sans-serif; font-size: 3.5rem; font-weight: 900; line-height: 1; background: linear-gradient(135deg, var(--lime), var(--orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .impact-stat .label { font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.5rem; }
+
+    /* COUNTER ANIMATION */
+    .counter { font-variant-numeric: tabular-nums; }
+
+    .pipeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; }
+    .pipeline::before { content: ''; position: absolute; top: 36px; left: 12%; right: 12%; height: 2px; background: linear-gradient(90deg, var(--lime), var(--orange)); z-index: 0; }
+    .pipe-step { text-align: center; position: relative; z-index: 1; padding: 0 1rem; }
+    .pipe-dot { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; }
+    .pipe-dot.lime { background: rgba(132,204,22,0.12); border: 2px solid var(--lime); }
+    .pipe-dot.orange { background: rgba(249,115,22,0.12); border: 2px solid var(--orange); }
+    .pipe-step h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; margin-bottom: 0.4rem; }
+    .pipe-step p { font-size: 0.8rem; color: var(--text-dim); line-height: 1.6; }
+
+    /* TESTIMONIALS */
+    .testimonials { padding: 7rem 3.5rem; background: var(--black); }
+    .testimonials-header { text-align: center; margin-bottom: 4rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .testimonial-card { background: var(--mid); border: 1px solid rgba(132,204,22,0.18); border-radius: 4px; padding: 2.5rem; transition: transform 0.3s, border-color 0.3s; }
+    .testimonial-card:hover { transform: translateY(-8px); border-color: rgba(132,204,22,0.4); }
+    .testimonial-stars { font-size: 1.2rem; margin-bottom: 1rem; }
+    .testimonial-text { font-size: 1rem; line-height: 1.8; color: var(--text-body); margin-bottom: 1.5rem; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+    .testimonial-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--lime), var(--orange)); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+    .testimonial-info h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 0.95rem; font-weight: 800; margin-bottom: 0.2rem; }
+    .testimonial-info p { font-size: 0.75rem; color: var(--text-dim); }
+
+    /* PARTNERS/SPONSORS SHOWCASE */
+    .partners { padding: 7rem 3.5rem; background: var(--dark); }
+    .partners-header { text-align: center; margin-bottom: 4rem; }
+    .partners-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+    .partner-logo { background: var(--black); border: 1px solid rgba(132,204,22,0.15); border-radius: 4px; padding: 2rem; display: flex; align-items: center; justify-content: center; min-height: 140px; transition: border-color 0.3s, background 0.3s; }
+    .partner-logo:hover { border-color: var(--lime); background: rgba(132,204,22,0.05); }
+    .partner-logo img { max-width: 100%; height: auto; }
+    .partner-placeholder { font-size: 2rem; text-align: center; }
+
+    /* NEWS/BLOG SECTION */
+    .news { padding: 7rem 3.5rem; background: var(--black); }
+    .news-header { text-align: center; margin-bottom: 4rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .news-card { background: var(--dark); border: 1px solid rgba(132,204,22,0.15); border-radius: 4px; overflow: hidden; transition: transform 0.3s, border-color 0.3s; }
+    .news-card:hover { transform: translateY(-8px); border-color: rgba(132,204,22,0.4); }
+    .news-image { width: 100%; height: 200px; background: linear-gradient(135deg, rgba(132,204,22,0.2), rgba(249,115,22,0.1)); display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+    .news-content { padding: 2rem; }
+    .news-date { font-size: 0.75rem; color: var(--lime); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .news-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; font-weight: 800; margin-bottom: 0.8rem; line-height: 1.3; }
+    .news-card p { font-size: 0.9rem; line-height: 1.6; color: var(--text-dim); margin-bottom: 1.5rem; }
+    .news-link { color: var(--lime); text-decoration: none; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.05em; transition: color 0.2s; }
+    .news-link:hover { color: var(--orange); }
+
+    /* FAQ */
+    .faq { padding: 7rem 3.5rem; background: var(--dark); }
+    .faq-header { text-align: center; margin-bottom: 4rem; }
+    .faq-container { max-width: 700px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid rgba(132,204,22,0.15); padding: 2rem 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-question { display: flex; justify-content: space-between; align-items: center; cursor: pointer; user-select: none; }
+    .faq-question h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.1rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #fff; }
+    .faq-toggle { font-size: 1.5rem; color: var(--lime); transition: transform 0.3s; }
+    .faq-toggle.active { transform: rotate(180deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; color: var(--text-body); font-size: 0.95rem; line-height: 1.7; }
+    .faq-answer.active { max-height: 500px; }
+
+    /* TEAM/FOUNDER SECTION */
+    .team { padding: 7rem 3.5rem; background: var(--black); }
+    .team-header { text-align: center; margin-bottom: 4rem; }
+    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .team-member { background: var(--mid); border: 1px solid rgba(132,204,22,0.18); border-radius: 4px; overflow: hidden; transition: transform 0.3s; }
+    .team-member:hover { transform: translateY(-8px); }
+    .member-photo { width: 100%; aspect-ratio: 1; background: linear-gradient(135deg, rgba(132,204,22,0.15), rgba(249,115,22,0.1)); display: flex; align-items: center; justify-content: center; font-size: 4rem; }
+    .member-info { padding: 2rem; text-align: center; }
+    .member-name { font-family: 'Barlow Condensed', sans-serif; font-size: 1.25rem; font-weight: 800; margin-bottom: 0.3rem; }
+    .member-role { font-size: 0.85rem; color: var(--lime); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; }
+    .member-bio { font-size: 0.9rem; line-height: 1.6; color: var(--text-dim); }
+
+    /* DONATE/CTA MODAL */
+    .modal { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.8); z-index: 1000; align-items: center; justify-content: center; }
+    .modal.active { display: flex; }
+    .modal-content { background: var(--dark); border: 1px solid rgba(132,204,22,0.25); border-radius: 4px; padding: 3rem; max-width: 600px; width: 90%; max-height: 90vh; overflow-y: auto; position: relative; }
+    .modal-close { position: absolute; top: 1.5rem; right: 1.5rem; background: none; border: none; color: var(--text-dim); font-size: 1.5rem; cursor: pointer; }
+    .modal-close:hover { color: var(--lime); }
+    .modal h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; font-weight: 900; margin-bottom: 1rem; }
+    .modal-form { display: flex; flex-direction: column; gap: 1.2rem; }
+    .modal-form input, .modal-form select, .modal-form textarea { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 0.8rem 1.2rem; border-radius: 2px; font-family: 'Barlow', sans-serif; outline: none; transition: border-color 0.2s; }
+    .modal-form input:focus, .modal-form select:focus, .modal-form textarea:focus { border-color: var(--lime); }
+    .modal-form textarea { min-height: 120px; resize: vertical; }
+
+    /* INVOLVE */
+    .involve { padding: 7rem 3.5rem; background: var(--black); }
+    .involve-header { max-width: 600px; margin-bottom: 4rem; }
+    .involve-lead { color: var(--text-body); font-size: 1rem; line-height: 1.75; font-weight: 300; }
+    .involve-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .involve-card { border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 2rem; transition: border-color 0.3s, transform 0.3s; position: relative; overflow: hidden; }
+    .involve-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--lime), var(--orange)); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
+    .involve-card:hover { border-color: rgba(132,204,22,0.3); transform: translateY(-4px); }
+    .involve-card:hover::before { transform: scaleX(1); }
+    .involve-card .ic-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .involve-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.8rem; }
+    .involve-card p { font-size: 0.88rem; line-height: 1.7; color: var(--text-dim); margin-bottom: 1.5rem; }
+    .involve-card button { background: var(--lime); color: var(--black); padding: 0.6rem 1.2rem; border: none; border-radius: 2px; font-weight: 700; cursor: pointer; font-size: 0.8rem; font-family: 'Barlow', sans-serif; transition: background 0.2s; }
+    .involve-card button:hover { background: var(--lime-dark); }
+
+    /* CONTACT */
+    .contact-section { background: var(--dark); padding: 7rem 3.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
+    .contact-h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem, 3.5vw, 3.2rem); font-weight: 900; text-transform: uppercase; line-height: 1.0; margin-bottom: 1rem; }
+    .contact-p { font-size: 0.95rem; line-height: 1.75; color: var(--text-body); margin-bottom: 1.5rem; }
+    .contact-detail { display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: var(--text-dim); margin-bottom: 0.6rem; }
+    .contact-detail .icon { color: var(--lime); font-size: 1rem; }
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .contact-form input, .contact-form textarea {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+      color: #fff; border-radius: 3px; padding: 0.9rem 1.2rem;
+      font-family: 'Barlow', sans-serif; font-size: 0.9rem; outline: none;
+      transition: border-color 0.2s; width: 100%;
+    }
+    .contact-form input:focus, .contact-form textarea:focus { border-color: var(--lime); }
+    .contact-form textarea { min-height: 120px; resize: vertical; }
+    .contact-form input::placeholder, .contact-form textarea::placeholder { color: rgba(255,255,255,0.22); }
+    .form-message { padding: 1rem; border-radius: 2px; font-size: 0.9rem; display: none; }
+    .form-message.success { background: rgba(132,204,22,0.15); color: var(--lime); border: 1px solid rgba(132,204,22,0.3); display: block; }
+    .form-message.error { background: rgba(249,115,22,0.15); color: var(--orange); border: 1px solid rgba(249,115,22,0.3); display: block; }
+
+    /* FOOTER */
+    footer { background: var(--black); border-top: 1px solid rgba(132,204,22,0.12); padding: 2.5rem 3.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+    .footer-brand { display: flex; align-items: center; gap: 0.75rem; }
+    .footer-badge { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, var(--lime), var(--orange)); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; }
+    .footer-name { font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+    .footer-copy { font-size: 0.75rem; color: var(--text-dim); }
+    .footer-flags { font-size: 1.5rem; }
+    .footer-socials { display: flex; gap: 1.5rem; }
+    .footer-socials a { color: var(--text-dim); text-decoration: none; font-size: 1rem; transition: color 0.2s; }
+    .footer-socials a:hover { color: var(--lime); }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .nav-toggle { display: block; }
+      .hero { padding: 8rem 1.5rem 4rem; }
+      .pitch-circle { display: none; }
+      .hero-flags { position: static; margin-top: 2rem; }
+      .story { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
+      .mission { padding: 4rem 1.5rem; }
+      .mission-grid { grid-template-columns: 1fr; }
+      .impact { padding: 4rem 1.5rem; }
+      .impact-stats { grid-template-columns: 1fr 1fr; }
+      .pipeline { grid-template-columns: 1fr; gap: 2rem; }
+      .pipeline::before { display: none; }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .partners-grid { grid-template-columns: repeat(2, 1fr); }
+      .news-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: 1fr; }
+      .involve { padding: 4rem 1.5rem; }
+      .involve-grid { grid-template-columns: 1fr; }
+      .contact-section { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .newsletter-form { flex-direction: column; }
+      footer { flex-direction: column; text-align: center; padding: 2rem 1.5rem; }
+      .footer-socials { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="badge">⚽</div>
+      <div class="wordmark">Dublin–Nairobi<span>Football Bridge</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#story" class="nav-link">Our Story</a></li>
+      <li><a href="#mission" class="nav-link">Mission</a></li>
+      <li><a href="#impact" class="nav-link">Impact</a></li>
+      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#involve" class="nav-link">Get Involved</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Contact Us</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#story" class="nav-link">Our Story</a>
+    <a href="#mission" class="nav-link">Mission</a>
+    <a href="#impact" class="nav-link">Impact</a>
+    <a href="#testimonials" class="nav-link">Testimonials</a>
+    <a href="#involve" class="nav-link">Get Involved</a>
+    <a href="#contact" class="nav-link">Contact Us</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="pitch-lines"></div>
+    <div class="hero-glow"></div>
+    <div class="pitch-circle">
+      <div class="pitch-circle-inner">⚽</div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-pill">
+        <span class="dot"></span>
+        Established 2026 · Dublin &amp; Nairobi
+      </div>
+      <h1>
+        Dublin<span class="h1-orange">–</span><br>
+        Nairobi<br>
+        <span class="h1-grad">Football</span><br>
+        Bridge
+      </h1>
+      <p class="hero-sub">
+        Born from a birthday visit to Nairobi. Built on a belief that every child deserves to play.
+        We connect <strong>Dublin's football community</strong> with <strong>Nairobi's next generation</strong> — 
+        one kit, one coach, one player at a time.
+      </p>
+      <div class="hero-buttons">
+        <a href="#story" class="btn-lime">Our Story</a>
+        <a href="#involve" class="btn-ghost">Get Involved</a>
+      </div>
+    </div>
+
+    <div class="hero-flags">
+      <div class="flag-pair">
+        <span>🇮🇪</span>
+        <span class="flag-arrow">→</span>
+        <span>🇰🇪</span>
+      </div>
+      <div class="flag-label">Dublin → Nairobi</div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER SIGNUP -->
+  <div class="newsletter-banner">
+    <h3>Stay Updated</h3>
+    <p>Get news on kit distributions, player spotlights, and ways to get involved.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="Enter your email" required aria-label="Newsletter email"/>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div>
+      <div class="story-card">
+        <div class="birthday-badge">🎂 28th Birthday · Nairobi 2026</div>
+        <span class="story-year">2026</span>
+        <div class="story-year-label">Year the Bridge was founded</div>
+        <div class="story-stat-row">
+          <div class="story-stat"><div class="n">🇮🇪</div><div class="l">Dublin</div></div>
+          <div class="story-stat"><div class="n">🇰🇪</div><div class="l">Nairobi</div></div>
+          <div class="story-stat"><div class="n">⚽</div><div class="l">Football</div></div>
+          <div class="story-stat"><div class="n">❤️</div><div class="l">Community</div></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section-tag">The Story Behind It All</div>
+      <h2 class="section-h2">A <span class="acc-lime">birthday trip</span> that changed everything</h2>
+      <p>
+        In 2026, on a visit to Nairobi to celebrate his 28th birthday, our founder returned to his Kenyan roots — reconnecting with family and immersing himself in the city he loved.
+      </p>
+      <p>
+        What he witnessed on the pitches of Nairobi stayed with him: <strong>kids with extraordinary talent and boundless passion for the game</strong> — but without the basic equipment to develop it. No proper boots. Worn-out kits. Makeshift goals.
+      </p>
+      <p>
+        Conversations with local coaches and former players — people introduced to him through family, who had devoted their lives to growing football in their communities — revealed both the depth of the problem and the scale of the opportunity. The talent was undeniable. The passion was unquestionable. The infrastructure just wasn't there.
+      </p>
+      <div class="quote-block">
+        <p>"I saw kids playing with everything they had, and I thought — back in Dublin, clubs are retiring kits every season. We can fix this. We can build a bridge."</p>
+        <cite>— Founder, Dublin–Nairobi Football Bridge</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission" id="mission">
+    <div class="mission-header">
+      <div class="section-tag">Why We Exist</div>
+      <h2 class="section-h2">Our <span class="acc-orange">Mission</span></h2>
+      <p class="mission-lead">To improve the game at grassroots level in Kenya and inspire the next generation of Kenyan players — by bridging the resources of Dublin's football ecosystem with the raw talent and spirit of Nairobi's communities.</p>
+    </div>
+    <div class="mission-grid">
+      <div class="mission-item">
+        <div class="mission-icon">👕</div>
+        <h3>Kit Collection</h3>
+        <p>We partner with FAI-affiliated Dublin clubs to collect retired kits and equipment, giving them a meaningful second life on Nairobi's pitches.</p>
+      </div>
+      <div class="mission-item">
+        <div class="mission-icon">🚚</div>
+        <h3>Direct Distribution</h3>
+        <p>Working with trusted local partners, we ensure donated kits reach the youth clubs and academies who need them most — direct, transparent, accountable.</p>
+      </div>
+      <div class="mission-item">
+        <div class="mission-icon">🌱</div>
+        <h3>Grassroots Growth</h3>
+        <p>Beyond kits, we support coaching development, player pathways, and community football infrastructure across Nairobi's neighbourhoods.</p>
+      </div>
+      <div class="mission-item">
+        <div class="mission-icon">🔭</div>
+        <h3>Talent Development</h3>
+        <p>We work towards creating structured pathways for talented Kenyan players — identifying, nurturing, and showcasing them on a wider stage.</p>
+      </div>
+      <div class="mission-item">
+        <div class="mission-icon">🤝</div>
+        <h3>Sustainable Model</h3>
+        <p>We build commercial sponsorship partnerships with Irish and Kenyan brands that fund the initiative long-term. Not charity alone — commerce with purpose.</p>
+      </div>
+      <div class="mission-item">
+        <div class="mission-icon">🌍</div>
+        <h3>Cultural Exchange</h3>
+        <p>Football is our vehicle. The bigger goal is a lasting connection between two communities across two continents, rooted in shared love of the game.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="impact" id="impact">
+    <div class="impact-header">
+      <div class="section-tag">By The Numbers &amp; How It Works</div>
+      <h2 class="section-h2">Our <span class="acc-lime">Impact</span> &amp; Process</h2>
+    </div>
+    <div class="impact-stats">
+      <div class="impact-stat"><div class="big counter" data-target="2026">0</div><div class="label">Year Founded</div></div>
+      <div class="impact-stat"><div class="big counter" data-target="2">0</div><div class="label">Continents Connected</div></div>
+      <div class="impact-stat"><div class="big">∞</div><div class="label">Potential Unlocked</div></div>
+      <div class="impact-stat"><div class="big counter" data-target="1">0</div><div class="label">Mission. Many Lives.</div></div>
+    </div>
+    <div class="pipeline">
+      <div class="pipe-step">
+        <div class="pipe-dot lime">👕</div>
+        <h4>Kit Donation</h4>
+        <p>Dublin clubs donate retired kits, boots &amp; equipment through our collection programme</p>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-dot orange">📦</div>
+        <h4>Ship to Nairobi</h4>
+        <p>Kits are consolidated, quality-checked and shipped directly to our Nairobi partners</p>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-dot lime">🏃</div>
+        <h4>Community Distribution</h4>
+        <p>Local coaches distribute kits to the youth players who need them most</p>
+      </div>
+      <div class="pipe-step">
+        <div class="pipe-dot orange">⭐</div>
+        <h4>Next Gen Inspired</h4>
+        <p>Properly equipped kids train, develop and fulfil their potential on the pitch</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-header">
+      <div class="section-tag">What People Say</div>
+      <h2 class="section-h2">Voices from the <span class="acc-lime">Bridge</span></h2>
+      <p class="mission-lead">Hear from coaches, players, and community leaders whose lives have been touched by the Dublin–Nairobi Football Bridge.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"These kits have transformed how our kids train. They feel valued, they're equipped properly, and we can now focus on developing their skills instead of worrying about equipment."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">👨‍🏫</div>
+          <div class="testimonial-info">
+            <h4>Coach James Kipchoge</h4>
+            <p>Nairobi Youth Academy</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"As a Dublin club, donating our retired kits to this cause has given us a sense of purpose beyond our borders. It's an incredible feeling knowing our kit is helping kids realize their potential."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">⚽</div>
+          <div class="testimonial-info">
+            <h4>Michael O'Connor</h4>
+            <p>Dublin FC Chairman</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"I received my first proper football kit through this initiative. It wasn't just gear — it was a belief that someone cared about my future. Now I'm training harder than ever."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">👦</div>
+          <div class="testimonial-info">
+            <h4>Kamau Okonkwo</h4>
+            <p>14-year-old Player, Nairobi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS/SPONSORS -->
+  <section class="partners">
+    <div class="partners-header">
+      <div class="section-tag">Our Partners</div>
+      <h2 class="section-h2">Brands Building <span class="acc-orange">Impact</span></h2>
+    </div>
+    <div class="partners-grid">
+      <div class="partner-logo">
+        <div class="partner-placeholder">🏢</div>
+      </div>
+      <div class="partner-logo">
+        <div class="partner-placeholder">🏢</div>
+      </div>
+      <div class="partner-logo">
+        <div class="partner-placeholder">🏢</div>
+      </div>
+      <div class="partner-logo">
+        <div class="partner-placeholder">🏢</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS/BLOG -->
+  <section class="news">
+    <div class="news-header">
+      <div class="section-tag">Latest Updates</div>
+      <h2 class="section-h2">Stories &amp; <span class="acc-lime">Updates</span></h2>
+    </div>
+    <div class="news-grid">
+      <article class="news-card">
+        <div class="news-image">📦</div>
+        <div class="news-content">
+          <div class="news-date">May 2026</div>
+          <h3>First Kit Shipment Arrives in Nairobi</h3>
+          <p>Over 500 kits from Dublin clubs have been distributed to 12 youth academies across Nairobi. Initial impact reports are overwhelmingly positive.</p>
+          <a href="#" class="news-link">Read More →</a>
+        </div>
+      </article>
+      <article class="news-card">
+        <div class="news-image">⭐</div>
+        <div class="news-content">
+          <div class="news-date">April 2026</div>
+          <h3>Meet Kamau: Our First Featured Player</h3>
+          <p>From playing barefoot on makeshift pitches to training in proper gear. Kamau's story is just the beginning of what the Bridge will achieve.</p>
+          <a href="#" class="news-link">Read More →</a>
+        </div>
+      </article>
+      <article class="news-card">
+        <div class="news-image">🤝</div>
+        <div class="news-content">
+          <div class="news-date">March 2026</div>
+          <h3>Welcome Our First Corporate Partner</h3>
+          <p>A leading Irish sportswear brand has committed to a 3-year partnership, providing funding and resources to scale kit distribution across Kenya.</p>
+          <a href="#" class="news-link">Read More →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="faq-header">
+      <div class="section-tag">Questions?</div>
+      <h2 class="section-h2">Frequently Asked <span class="acc-orange">Questions</span></h2>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>How do you ensure kits reach the right players?</h3>
+          <span class="faq-toggle">▼</span>
+        </div>
+        <div class="faq-answer">We work directly with established local coaches and academy directors in Nairobi. Our local partners have deep relationships with youth in their communities, so distribution is transparent and targeted to where need is greatest. We also maintain detailed records of all distributions.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Can my club donate kits?</h3>
+          <span class="faq-toggle">▼</span>
+        </div>
+        <div class="faq-answer">Yes! We partner with Dublin football clubs of all levels. If you're retiring kits at season end or have equipment you'd like to repurpose, contact us through the form below. We handle logistics and ensure everything is quality-checked before shipping.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Are donations tax-deductible?</h3>
+          <span class="faq-toggle">▼</span>
+        </div>
+        <div class="faq-answer">We're currently working on formal charity registration in both Ireland and Kenya. In the meantime, contact us directly for information about how your support can be documented for tax purposes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>What sponsorship opportunities exist?</h3>
+          <span class="faq-toggle">▼</span>
+        </div>
+        <div class="faq-answer">We offer several partnership tiers for brands — from logistics and distribution funding, to grassroots visibility in both Dublin and Nairobi. Sponsorships are authentic, long-term, and designed around genuine impact, not just branding.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>How can I volunteer?</h3>
+          <span class="faq-toggle">▼</span>
+        </div>
+        <div class="faq-answer">We need help across many areas — kit collection coordination in Dublin, logistics support, fundraising, and on-the-ground distribution in Nairobi. Fill out the contact form and let us know how you'd like to contribute. We'll match you with opportunities that suit your skills.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team">
+    <div class="team-header">
+      <div class="section-tag">The People Behind It</div>
+      <h2 class="section-h2">Meet Our <span class="acc-lime">Team</span></h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-member">
+        <div class="member-photo">👨‍💼</div>
+        <div class="member-info">
+          <h4 class="member-name">Founder & Visionary</h4>
+          <p class="member-role">Birthday Inspiration</p>
+          <p class="member-bio">Born in Dublin, rooted in Kenya. Saw a problem, believed in a solution, and built a bridge between two footballing communities.</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="member-photo">👩‍💼</div>
+        <div class="member-info">
+          <h4 class="member-name">Operations Lead</h4>
+          <p class="member-role">Nairobi Hub</p>
+          <p class="member-bio">Manages on-the-ground distribution, coordinates with local coaches, and ensures every kit reaches the hands that need it most.</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="member-photo">👨‍💻</div>
+        <div class="member-info">
+          <h4 class="member-name">Partnership Manager</h4>
+          <p class="member-role">Dublin & Beyond</p>
+          <p class="member-bio">Builds relationships with clubs, coordinates kit donations, and creates commercial partnerships that fund long-term impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET INVOLVED -->
+  <section class="involve" id="involve">
+    <div class="involve-header">
+      <div class="section-tag">Join The Movement</div>
+      <h2 class="section-h2">Get <span class="acc-lime">Involved</span></h2>
+      <p class="involve-lead">Whether you're a Dublin football club, a brand looking for a meaningful partnership, or an individual who wants to make a difference — there's a place for you in this bridge.</p>
+    </div>
+    <div class="involve-grid">
+      <div class="involve-card">
+        <div class="ic-icon">🏟️</div>
+        <h3>Football Clubs</h3>
+        <p>Are you a Dublin club retiring kits or equipment at season end? Partner with us to give your old gear a new life — and a powerful story that inspires kids in Nairobi.</p>
+        <button onclick="openModal('club')">Learn More</button>
+      </div>
+      <div class="involve-card">
+        <div class="ic-icon">🍺</div>
+        <h3>Brand Sponsors</h3>
+        <p>We're building commercial partnerships with Irish and Kenyan brands who want authentic grassroots visibility — and a genuine connection to community impact across two continents.</p>
+        <button onclick="openModal('sponsor')">Learn More</button>
+      </div>
+      <div class="involve-card">
+        <div class="ic-icon">🙋</div>
+        <h3>Volunteers &amp; Supporters</h3>
+        <p>From logistics support in Dublin to on-the-ground distribution in Nairobi — passionate people with a shared belief in the power of football are the heart of this initiative.</p>
+        <button onclick="openModal('volunteer')">Get Started</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS -->
+  <div class="modal" id="clubModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('club')">&times;</button>
+      <h2>Partner with Us</h2>
+      <p style="color: var(--text-body); margin-bottom: 1.5rem;">Tell us about your club and how you'd like to support the Bridge.</p>
+      <form class="modal-form" id="clubForm">
+        <input type="text" placeholder="Club Name" required/>
+        <input type="email" placeholder="Contact Email" required/>
+        <input type="tel" placeholder="Phone Number" required/>
+        <select required>
+          <option value="">Select participation type</option>
+          <option value="kit-donation">Kit Donation</option>
+          <option value="volunteer">Volunteer Support</option>
+          <option value="fundraising">Fundraising Event</option>
+          <option value="other">Other</option>
+        </select>
+        <textarea placeholder="Tell us more about your club and interest..." required></textarea>
+        <button type="submit" class="btn-lime">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="sponsorModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('sponsor')">&times;</button>
+      <h2>Sponsorship Opportunities</h2>
+      <p style="color: var(--text-body); margin-bottom: 1.5rem;">Let's discuss how your brand can build authentic impact with the Bridge.</p>
+      <form class="modal-form" id="sponsorForm">
+        <input type="text" placeholder="Company Name" required/>
+        <input type="email" placeholder="Contact Email" required/>
+        <input type="tel" placeholder="Phone Number" required/>
+        <select required>
+          <option value="">Select sponsorship tier</option>
+          <option value="grassroots">Grassroots Supporter</option>
+          <option value="impact">Impact Partner</option>
+          <option value="primary">Primary Partner</option>
+        </select>
+        <textarea placeholder="Tell us about your brand and sponsorship interests..." required></textarea>
+        <button type="submit" class="btn-lime">Submit Proposal</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="volunteerModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('volunteer')">&times;</button>
+      <h2>Volunteer with Us</h2>
+      <p style="color: var(--text-body); margin-bottom: 1.5rem;">Join our community and make a real difference. Every skill helps.</p>
+      <form class="modal-form" id="volunteerForm">
+        <input type="text" placeholder="Your Name" required/>
+        <input type="email" placeholder="Email Address" required/>
+        <input type="tel" placeholder="Phone Number" required/>
+        <select required>
+          <option value="">Select area of interest</option>
+          <option value="logistics">Logistics & Kit Collection</option>
+          <option value="fundraising">Fundraising</option>
+          <option value="social">Social Media & Marketing</option>
+          <option value="nairobi">On-the-Ground in Nairobi</option>
+          <option value="other">Other Skills</option>
+        </select>
+        <textarea placeholder="Tell us about yourself and availability..." required></textarea>
+        <button type="submit" class="btn-lime">Get Started</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div>
+      <div class="section-tag">Reach Out</div>
+      <h2 class="contact-h2">Let's build this <span class="acc-lime">bridge</span> together</h2>
+      <p class="contact-p">Whether you want to donate kits, discuss a sponsorship, volunteer, or simply learn more about what we're building — we'd love to hear from you.</p>
+      <div class="contact-detail"><span class="icon">📍</span><span>Dublin, Ireland</span></div>
+      <div class="contact-detail"><span class="icon">📍</span><span>Nairobi, Kenya</span></div>
+      <div class="contact-detail"><span class="icon">📧</span><span><a href="mailto:hello@dublinnairobi.football" style="color: inherit; text-decoration: none;">hello@dublinnairobi.football</a></span></div>
+      <div class="contact-detail"><span class="icon">🕒</span><span>Response within 24-48 hours</span></div>
+      <br/>
+      <div style="font-size:2rem; margin-top:0.5rem; display:flex; gap:0.6rem;">🇮🇪 ⚽ 🇰🇪</div>
+    </div>
+    <div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required aria-label="Full name"/>
+          <input type="email" placeholder="Email Address" required aria-label="Email address"/>
+        </div>
+        <input type="text" placeholder="Organisation / Club (if applicable)" aria-label="Organization"/>
+        <input type="text" placeholder="Subject" required aria-label="Message subject"/>
+        <textarea placeholder="Tell us how you'd like to get involved..." required aria-label="Message"></textarea>
+        <button type="submit" class="btn-lime">Send Message</button>
+        <div class="form-message" id="formMessage"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">
+      <div class="footer-badge">⚽</div>
+      <div class="footer-name">Dublin–Nairobi Football Bridge</div>
+    </div>
+    <div class="footer-socials">
+      <a href="https://twitter.com" title="Follow on Twitter" target="_blank">𝕏</a>
+      <a href="https://instagram.com" title="Follow on Instagram" target="_blank">📷</a>
+      <a href="https://facebook.com" title="Follow on Facebook" target="_blank">f</a>
+      <a href="https://linkedin.com" title="Follow on LinkedIn" target="_blank">in</a>
+    </div>
+    <div class="footer-copy">© 2026 Dublin–Nairobi Football Bridge. All rights reserved. Est. Dublin, Ireland.</div>
+    <div class="footer-flags">🇮🇪 ⚽ 🇰🇪</div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    navToggle.addEventListener('click', () => {
+      mobileMenu.style.display = mobileMenu.style.display === 'flex' ? 'none' : 'flex';
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.style.display = 'none';
+      });
+    });
+
+    // Active Navigation Link
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const sections = document.querySelectorAll('section[id]');
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (scrollY >= sectionTop - 200) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').slice(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Counter Animation
+    const counters = document.querySelectorAll('.counter');
+    const observerOptions = {
+      threshold: 0.5
+    };
+
+    const observerCallback = (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !entry.target.dataset.animated) {
+          const target = parseInt(entry.target.dataset.target);
+          const duration = 2000;
+          const start = Date.now();
+
+          const animate = () => {
+            const elapsed = Date.now() - start;
+            const progress = Math.min(elapsed / duration, 1);
+            entry.target.textContent = Math.floor(target * progress);
+
+            if (progress < 1) {
+              requestAnimationFrame(animate);
+            } else {
+              entry.target.textContent = target;
+              entry.target.dataset.animated = 'true';
+            }
+          };
+
+          animate();
+        }
+      });
+    };
+
+    const observer = new IntersectionObserver(observerCallback, observerOptions);
+    counters.forEach(counter => observer.observe(counter));
+
+    // FAQ Accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      const answer = item.querySelector('.faq-answer');
+      const toggle = item.querySelector('.faq-toggle');
+
+      question.addEventListener('click', () => {
+        answer.classList.toggle('active');
+        toggle.classList.toggle('active');
+      });
+    });
+
+    // Modal Functions
+    function openModal(type) {
+      const modalId = type === 'club' ? 'clubModal' : type === 'sponsor' ? 'sponsorModal' : 'volunteerModal';
+      document.getElementById(modalId).classList.add('active');
+    }
+
+    function closeModal(type) {
+      const modalId = type === 'club' ? 'clubModal' : type === 'sponsor' ? 'sponsorModal' : 'volunteerModal';
+      document.getElementById(modalId).classList.remove('active');
+    }
+
+    // Close modal on outside click
+    document.querySelectorAll('.modal').forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          modal.classList.remove('active');
+        }
+      });
+    });
+
+    // Form Validation and Submission
+    const forms = [
+      { id: 'contactForm', name: 'Contact' },
+      { id: 'clubForm', name: 'Club Partnership' },
+      { id: 'sponsorForm', name: 'Sponsorship' },
+      { id: 'volunteerForm', name: 'Volunteer' },
+      { id: 'newsletterForm', name: 'Newsletter' }
+    ];
+
+    forms.forEach(formConfig => {
+      const form = document.getElementById(formConfig.id);
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          // Validate email fields
+          const emailInputs = form.querySelectorAll('input[type="email"]');
+          let isValid = true;
+
+          emailInputs.forEach(input => {
+            const email = input.value.trim();
+            if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
+              input.style.borderColor = 'var(--orange)';
+              isValid = false;
+            } else {
+              input.style.borderColor = '';
+            }
+          });
+
+          if (!isValid) return;
+
+          // Simulate form submission
+          try {
+            // In a real application, you would send this to a backend
+            console.log(`${formConfig.name} form submitted:`, new FormData(form));
+
+            // Show success message
+            if (formConfig.id === 'contactForm') {
+              const messageDiv = document.getElementById('formMessage');
+              messageDiv.textContent = '✓ Message sent successfully! We\'ll get back to you within 24-48 hours.';
+              messageDiv.className = 'form-message success';
+              form.reset();
+              setTimeout(() => {
+                messageDiv.style.display = 'none';
+              }, 5000);
+            } else {
+              alert(`Thank you for your ${formConfig.name}! We'll review your submission and get back to you soon.`);
+              form.reset();
+              closeModal(formConfig.id.split('Form')[0]);
+            }
+          } catch (error) {
+            console.error('Form submission error:', error);
+            if (formConfig.id === 'contactForm') {
+              const messageDiv = document.getElementById('formMessage');
+              messageDiv.textContent = '✗ There was an error sending your message. Please try again.';
+              messageDiv.className = 'form-message error';
+            }
+          }
+        });
+      }
+    });
+
+    // Lazy load images
+    if ('IntersectionObserver' in window) {
+      const images = document.querySelectorAll('img[data-src]');
+      const imageObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            img.src = img.dataset.src;
+            img.removeAttribute('data-src');
+            imageObserver.unobserve(img);
+          }
+        });
+      });
+      images.forEach(img => imageObserver.observe(img));
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href !== '#' && document.querySelector(href)) {
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
